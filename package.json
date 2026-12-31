@@ -1,0 +1,21 @@
+{
+  "name": "mandarin-reading",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "benchmark": "node scripts/compare.mjs"
+  },
+  "dependencies": {
+    "@anylang/bergamot-wasm": "1.0.0",
+    "@langle/mt-en-zh": "2026.1125.0",
+    "@leonsilicon/hsk3.1": "0.0.1",
+    "esbuild": "0.28.2",
+    "pinyin-pro": "3.29.5"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}
