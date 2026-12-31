@@ -54,6 +54,6 @@ for (const browser of browsers) {
       browser + '/local/' + pack.split('/').at(-1) + '.txt'
     )
   }
-  await copyFile('NOTICES.md', browser + '/local/NOTICES.md')
+  await copyFile('docs/NOTICES.md', browser + '/local/NOTICES.md')
   console.log(browser, 'built with', Object.keys(lex).length, 'English forms')
 }
