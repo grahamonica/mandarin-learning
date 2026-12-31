@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mandarin</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <img width="26" height="26" src="icon48.png" alt="" />
+      <h1>Mandarin</h1>
+    </header>
+    <fieldset aria-label="Display" disabled>
+      <label><input type="radio" tabindex="0" value="pinyin" name="mode" /><span>Pinyin</span></label>
+      <label
+        ><input type="radio" tabindex="0" value="characters" name="mode" /><span>Characters</span></label
+      >
+      <label><input type="radio" tabindex="0" value="off" name="mode" /><span>Off</span></label>
+    </fieldset>
+    <label class="row" for="level">
+      Level
+      <span class="picker">
+        <select id="level" disabled>
+          <option value="1">HSK 1</option>
+          <option value="2">HSK 2</option>
+          <option value="3">HSK 3</option>
+          <option value="4">HSK 4</option>
+          <option value="5">HSK 5</option>
+          <option value="6">HSK 6</option>
+          <option value="7">HSK 7–9</option>
+        </select>
+      </span>
+    </label>
+    <label class="row site" hidden>
+      <span>Pause on <bdi id="site"></bdi></span>
+      <input type="checkbox" role="switch" tabindex="0" id="pause" />
+    </label>
+    <output role="alert" hidden></output>
+  </body>
+</html>
